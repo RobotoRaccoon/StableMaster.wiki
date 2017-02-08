@@ -7,7 +7,7 @@
 | stablemaster.help | true | Can use the help command |
 | stablemaster.info | true | Can use the info command |
 | stablemaster.release | op | Can use the release command |
-| stablemaster.reload | op | Reload the **config.yml** and **lang.yml** | 
+| stablemaster.reload | op | Can use the reload command | 
 | stablemaster.rename | op | Can use the rename command |
 | stablemaster.rename.colors | op | Allows color codes to be used in the animals name |
 | stablemaster.teleport | op | Can use the teleport command |
