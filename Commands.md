@@ -1,0 +1,16 @@
+You can access all commands with `/stablemaster` or it's alias `/sm`  
+To access all of the sub-commands, simply run `/sm <sub-command...>` from the list below
+
+## Subcommands
+| Name | Usage | Description |
+| ---- | ----- | ----------- |
+| Addrider | addrider \<player\> | Permit **player** to ride your animal |
+| Delrider | delrider \<player\> | Disallow **player** from riding your animal |
+| Give | give \<player\> | Transfer ownership of your animal to **player** |
+| Info | info | Get information on an animal |
+| Release | release | Revoke ownership of, and untame your animal |
+| Rename | rename \<new-name\> | Change the nameplate of your animal. Colors require an additional permission |
+| Teleport | teleport | Transport your animal elsewhere. Run the same command at the destination |
+
+## Permissions
+Please see the **[Permissions](https://github.com/RobotoRaccoon/StableMaster/wiki/Permissions)** page
