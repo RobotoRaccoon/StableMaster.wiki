@@ -5,7 +5,7 @@ Simply tame the animal as you would in vanilla Minecraft. This of course means t
 Yes, as ownership is determined by the vanilla animal owner.
 
 ### How do I see who owns an animal?
-Run `/sm info` and punch the horse.
+Run `/sm info` and punch the animal.
 
 ### How can I let my friend ride my horse?
 Run `/sm addrider <friends-name>` and then punch the horse, they will now be able to ride it.
