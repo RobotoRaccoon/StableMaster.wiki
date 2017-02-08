@@ -1,6 +1,9 @@
 ### How do I claim an animal?  
 Simply tame the animal as you would in vanilla Minecraft. This of course means that any tamed animals are already registered with this plugin. Animals do not need to be named to be claimed
 
+### Will my previously tamed animals work with SM?
+Yes, as ownership is determined by the vanilla animal owner.
+
 ### How do I see who owns an animal?
 Run `/sm info` and punch the horse.
 
