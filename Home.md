@@ -8,4 +8,4 @@ All you need to do to claim an animal is to tame it like you would in vanilla, a
 Just drop **StableMaster.jar** into your **plugins/** folder and you'll be good to go!
 
 ### Configuration
-_Please use the navigation pane to the right for commands, permissions, and configuration_
+_Please use the navigation pane to the right for [commands](https://github.com/RobotoRaccoon/StableMaster/wiki/Commands), [permissions](https://github.com/RobotoRaccoon/StableMaster/wiki/Permissions), and [configuration](https://github.com/RobotoRaccoon/StableMaster/wiki/Configuration)_
