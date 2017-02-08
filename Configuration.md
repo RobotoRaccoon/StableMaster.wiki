@@ -1,0 +1,42 @@
+Below are some sections inside the **config.yml** file, please view the **[default config](https://github.com/RobotoRaccoon/StableMaster/blob/master/src/main/resources/config.yml)** for the most up-to-date version
+
+## Command
+### Info command
+The info settings change which information you wish players to see about animals. Those with the `stablemaster.bypass.command.info` permission can see the respective `bypass-as-level`. eg, bypass level of 0 means they can view everything.
+
+| Integer | Display Level |
+| --- | --- |
+| 0 | No one can see this |
+| 1 | Only the owner can see this |
+| 2 | Only the owner and riders can see this |
+| 3 | Everyone can see this |
+
+| Setting | Type | Description |
+| --- | --- |--- |
+| info.owner | Integer | Who the horse owner is |
+| info.permitted-riders | Integer | Who is allowed to ride this horse (Horse/llama only) |
+| info.health | Integer | What the horse's current and max health is |
+| info.jump-strength | Integer | How high the horse can jump (Horse/llama only) |
+| info.max-speed | Integer | How fast the animal can run |
+| info.variant | Integer | What kind of animal it is |
+
+### Other commands
+| Setting | Type | Description |
+| --- | --- |--- |
+| release.clear-custom-name | Boolean | Will the animals name reset once released |
+| rename.name-always-visible | Boolean | Should the nameplate always be visible or only when looking at the animal |
+
+## Aliases
+In here you can define aliases for any of the existing commands. See the default config if you are unsure how to add new aliases.  
+
+## Protection
+| Setting | Type | Description |
+| --- | --- |--- |
+| complete-bypass | Boolean | Should players with the bypass permission always hurt animals, or act as owner |
+| owner-melee | Boolean | Can the owner hurt the animal with hand-held weapons |
+| owner-ranged | Boolean | Can the owner hurt the animal with ranged weapons |
+| player-melee | Boolean | Can any player hurt the animal with hand-held weapons |
+| player-ranged | Boolean | Can any player hurt the animal with ranged weapons |
+| monster-melee | Boolean | Can monsters punch the animal |
+| monster-ranged | Boolean | Can monsters shoot the animal |
+| other-ranged | Boolean | Protect against projectiles that aren't players or monsters |
