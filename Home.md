@@ -8,4 +8,4 @@ All you need to do to claim an animal is to tame it like you would in vanilla, a
 Just drop **StableMaster.jar** into your **plugins/** folder and you'll be good to go!
 
 ### Configuration
-_Please use the navigation pane to the right_
+_Please use the navigation pane to the right for commands, permissions, and configuration_
