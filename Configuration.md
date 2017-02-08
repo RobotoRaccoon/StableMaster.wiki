@@ -1,3 +1,7 @@
+# Lang
+All messages that are sent to players are retrieved from the **lang.yml**. If you wish to edit these, simply edit this file. There are currently no translations for this file, but I will accept any if you wish to send them to me.
+
+# Config
 Below are some sections inside the **config.yml** file, please view the **[default config](https://github.com/RobotoRaccoon/StableMaster/blob/master/src/main/resources/config.yml)** for the most up-to-date version
 
 ## Command
