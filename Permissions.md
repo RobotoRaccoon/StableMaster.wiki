@@ -1,0 +1,26 @@
+## Regular permissions
+| Permission | Default | Description |
+| ---------- |:-------:| ----------- |
+| stablemaster.addrider | true | Can use the addrider command |
+| stablemaster.delrider | true | Can use the delrider command |
+| stablemaster.give | true | Can use the give command |
+| stablemaster.help | true | Can use the help command |
+| stablemaster.info | true | Can use the info command |
+| stablemaster.release | op | Can use the release command |
+| stablemaster.rename | op | Can use the rename command |
+| stablemaster.rename.colors | op | Allows color codes to be used in the animals name |
+| stablemaster.teleport | op | Can use the teleport command |
+
+## Bypass permissions
+| Permission | Default | Description |
+| ---------- |:-------:| ----------- |
+| stablemaster.bypass | op | The parent permission to the bypass nodes, allows all sub-nodes |
+| stablemaster.bypass.protection | op | Bypass animal protection and act as the owner |
+| stablemaster.bypass.ride | op | Bypass horse ownership and ride any horse you like |
+| stablemaster.bypass.command.addrider | op | Act as the owner to all animals for the given command |
+| stablemaster.bypass.command.delrider | op | ^ |
+| stablemaster.bypass.command.give | op | ^ |
+| stablemaster.bypass.command.info | op | ^ |
+| stablemaster.bypass.command.release | op | ^ |
+| stablemaster.bypass.command.rename | op | ^ |
+| stablemaster.bypass.command.teleport | op | ^ |
