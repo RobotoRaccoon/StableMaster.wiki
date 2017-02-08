@@ -9,6 +9,7 @@ To access all of the sub-commands, simply run `/sm <sub-command...>` from the li
 | Give | give \<player\> | Transfer ownership of your animal to **player** |
 | Info | info | Get information on an animal |
 | Release | release | Revoke ownership of, and untame your animal |
+| Reload | reload | Reload the **config.yml** and **lang.yml** |
 | Rename | rename \<new-name\> | Change the nameplate of your animal. Colors require an additional permission |
 | Teleport | teleport | Transport your animal elsewhere. Run the same command at the destination |
 
