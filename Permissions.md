@@ -25,3 +25,16 @@
 | stablemaster.bypass.command.release | op | ^ |
 | stablemaster.bypass.command.rename | op | ^ |
 | stablemaster.bypass.command.teleport | op | ^ |
+
+## Taming permissions
+| Permission | Default | Description |
+| ---------- |:-------:| ----------- |
+| stablemaster.tame | true | Parent permission to below nodes |
+| stablemaster.tame.donkey | true | Allow user to tame this animal |
+| stablemaster.tame.horse | true | ^ |
+| stablemaster.tame.llama | true | ^ |
+| stablemaster.tame.mule | true | ^ |
+| stablemaster.tame.ocelot | true | ^ |
+| stablemaster.tame.skeleton_horse | true | ^ |
+| stablemaster.tame.zombie_horse | true | ^ |
+| stablemaster.tame.wolf | true | ^ |
