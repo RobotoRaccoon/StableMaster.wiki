@@ -35,7 +35,6 @@
 | stablemaster.tame.llama | true | ^ |
 | stablemaster.tame.mule | true | ^ |
 | stablemaster.tame.ocelot | true | ^ |
-| stablemaster.tame.parrot | true | ^ |
 | stablemaster.tame.skeleton_horse | true | ^ |
 | stablemaster.tame.zombie_horse | true | ^ |
 | stablemaster.tame.wolf | true | ^ |
