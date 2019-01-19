@@ -2,6 +2,7 @@
 | Permission | Default | Description |
 | ---------- |:-------:| ----------- |
 | stablemaster.addrider | true | Can use the addrider command |
+| stablemaster.calm | true | Can use the calm command |
 | stablemaster.delrider | true | Can use the delrider command |
 | stablemaster.give | true | Can use the give command |
 | stablemaster.help | true | Can use the help command |
@@ -19,6 +20,7 @@
 | stablemaster.bypass.protection | op | Bypass animal protection and act as the owner |
 | stablemaster.bypass.ride | op | Bypass horse ownership and ride any horse you like |
 | stablemaster.bypass.command.addrider | op | Act as the owner to all animals for the given command |
+| stablemaster.bypass.command.calm | op | ^ |
 | stablemaster.bypass.command.delrider | op | ^ |
 | stablemaster.bypass.command.give | op | ^ |
 | stablemaster.bypass.command.info | op | ^ |
