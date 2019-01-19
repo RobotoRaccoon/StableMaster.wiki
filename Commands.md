@@ -5,6 +5,7 @@ To access all of the sub-commands, simply run `/sm <sub-command...>` from the li
 | Name | Usage | Description |
 | ---- | ----- | ----------- |
 | Addrider | addrider \<player\> | Permit **player** to ride your animal |
+| Calm | calm | Calms all your nearby animals |
 | Delrider | delrider \<player\> | Disallow **player** from riding your animal |
 | Give | give \<player\> | Transfer ownership of your animal to **player** |
 | Info | info | Get information on an animal |
