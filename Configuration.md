@@ -49,6 +49,6 @@ In here you can define aliases for any of the existing commands. See the default
 ### Cause protection
 All possible causes that can be prevented at are located within Bukkit's Javadocs for [DamageCause](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). Look in the "Enum Constants" section, and use their lowercase name as the cause.
 
-You may add these as "default.<cause>" for global protection or "animal.<animal>.<cause>" to cater for a specific animal. Please see the sample config for exact usage of this feature.
+You may add these as "default.(cause)" for global protection or "animal.(animal).(cause)" to cater for a specific animal. Please see the sample config for exact usage of this feature.
 
 For example, to protect all wolves from receiving thorns damage, set "animal.wolf.thorns" to true.
