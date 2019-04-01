@@ -16,7 +16,9 @@ Make use of the `/sm teleport` command with these simple steps:
 1. Run the command  
 2. Punch the animal  
 3. Return home  
-4. Run the same command again  
+4. Run the same command again
+
+You may also teleport multiple animals at the same time by repeating step 2 until you're satisfied.
 
 ### Will this plugin ever support farm animals?
 No.
