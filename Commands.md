@@ -12,6 +12,7 @@ To access all of the sub-commands, simply run `/sm <sub-command...>` from the li
 | Release | release | Revoke ownership of, and untame your animal |
 | Reload | reload | Reload the **config.yml** and **lang.yml** |
 | Rename | rename \<new-name\> | Change the nameplate of your animal. Colors require an additional permission |
+| Sit | sit | Forcibly ride one of your own animals |
 | Teleport | teleport | Transport your animal elsewhere. Run the same command at the destination |
 
 ## Permissions
