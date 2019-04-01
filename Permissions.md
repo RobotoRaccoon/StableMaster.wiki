@@ -11,6 +11,7 @@
 | stablemaster.reload | op | Can use the reload command | 
 | stablemaster.rename | op | Can use the rename command |
 | stablemaster.rename.colors | op | Allows color codes to be used in the animals name |
+| stablemaster.sit | op | Allows user to forcibly ride their animal |
 | stablemaster.teleport | op | Can use the teleport command |
 
 ## Bypass permissions
@@ -26,6 +27,7 @@
 | stablemaster.bypass.command.info | op | ^ |
 | stablemaster.bypass.command.release | op | ^ |
 | stablemaster.bypass.command.rename | op | ^ |
+| stablemaster.bypass.command.sit | op | ^ |
 | stablemaster.bypass.command.teleport | op | ^ |
 
 ## Taming permissions
