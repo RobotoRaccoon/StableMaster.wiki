@@ -34,12 +34,13 @@
 | Permission | Default | Description |
 | ---------- |:-------:| ----------- |
 | stablemaster.tame | true | Parent permission to below nodes |
-| stablemaster.tame.donkey | true | Allow user to tame this animal |
+| stablemaster.tame.cat | true | Allow user to tame this animal |
+| stablemaster.tame.donkey | true | ^ |
 | stablemaster.tame.horse | true | ^ |
 | stablemaster.tame.llama | true | ^ |
 | stablemaster.tame.mule | true | ^ |
-| stablemaster.tame.ocelot | true | ^ |
 | stablemaster.tame.parrot | true | ^ |
 | stablemaster.tame.skeleton_horse | true | ^ |
-| stablemaster.tame.zombie_horse | true | ^ |
+| stablemaster.tame.trader_llama | true | ^ |
 | stablemaster.tame.wolf | true | ^ |
+| stablemaster.tame.zombie_horse | true | ^ |
