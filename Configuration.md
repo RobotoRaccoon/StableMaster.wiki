@@ -29,9 +29,10 @@ The info settings change which information you wish players to see about animals
 | --- | --- |--- |
 | release.clear-custom-name | Boolean | Will the animals name reset once released |
 | rename.name-always-visible | Boolean | Should the nameplate always be visible or only when looking at the animal |
+| teleport.cross-world | Boolean | Should a player be able to teleport animals across worlds |
 
 ## Aliases
-In here you can define aliases for any of the existing commands. See the default config if you are unsure how to add new aliases.  
+In here you can define aliases for any of the existing commands. See the sample config if you are unsure how to add new aliases.  
 
 ## Protection
 ### Source protection
