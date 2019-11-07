@@ -14,6 +14,7 @@ To access all of the sub-commands, simply run `/sm <sub-command...>` from the li
 | Rename | rename \<new-name\> | Change the nameplate of your animal. Colors require an additional permission |
 | Sit | sit | Forcibly ride one of your own animals |
 | Teleport | teleport | Transport your animal elsewhere. Run the same command at the destination |
+| Unname | unname | Remove the nameplate of an animal |
 
 ## Permissions
 Please see the **[Permissions](https://github.com/RobotoRaccoon/StableMaster/wiki/Permissions)** page
