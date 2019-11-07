@@ -13,6 +13,7 @@
 | stablemaster.rename.colors | op | Allows color codes to be used in the animals name |
 | stablemaster.sit | op | Can use the sit command |
 | stablemaster.teleport | op | Can use the teleport command |
+| stablemaster.unname| op | Can use the unname command |
 
 ## Bypass permissions
 | Permission | Default | Description |
@@ -29,6 +30,7 @@
 | stablemaster.bypass.command.rename | op | ^ |
 | stablemaster.bypass.command.sit | op | ^ |
 | stablemaster.bypass.command.teleport | op | ^ |
+| stablemaster.bypass.command.unname | op | ^ |
 
 ## Taming permissions
 | Permission | Default | Description |
