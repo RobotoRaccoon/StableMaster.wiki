@@ -38,6 +38,8 @@ In here you can define aliases for any of the existing commands. See the sample 
 ### Source protection
 | Setting | Type | Description |
 | --- | --- |--- |
+| deny-list | Boolean | Should all `worlds` be denied (blacklist) or allowed (whitelist) |
+| worlds | Array<String> | List of worlds to deny or allow given `deny-list` |
 | complete-bypass | Boolean | Should players with the bypass permission always hurt animals, or act as owner |
 | owner-melee | Boolean | Can the owner hurt the animal with hand-held weapons |
 | owner-ranged | Boolean | Can the owner hurt the animal with ranged weapons |
